@@ -1,14 +1,15 @@
 {
 	"name" : "Small ERA II mods",
 	"description" : "VCMI ports of various ERA II mods. Click at any submod to get more info in description window",
-	"version" : "1.7",
+	"version" : "1.8",
 	"author" : "various, port: Avatar",
 	"contact" : "http://heroescommunity.com/viewthread.php3?TID=39062",
 	"modType" : "Graphical",
 	"compatibility" : {
-		"min" : "1.0.0"
+		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"1.8" : ["VCMI 1.8 compatibility.", "Corrected missing version numbers in eight battle grid variants."],
 		"1.7" : [
 			"Moved new flags submod to the new-style interface mod (still can be installed separately)"
 		],

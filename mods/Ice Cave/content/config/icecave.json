@@ -22,6 +22,7 @@
 			"underground",
 			"unknown"
 		],
+		"grailRumor" : "The Grail is hidden in an ice cave.",
 		"shortIdentifier" : "sn",
 		"river" : "iceRiver",
 		"battleFields" : [
@@ -60,6 +61,7 @@
 			"underground",
 			"unknown"
 		],
+		"grailRumor" : "The Grail is hidden in an ice cave.",
 		"shortIdentifier" : "ri",
 		"battleFields" : [
 			"snow_mountains",
