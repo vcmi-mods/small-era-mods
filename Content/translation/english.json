@@ -1,6 +1,8 @@
 {
 	"road.small-era-mods.ice cave.iceRoad.name" : "Ice Road",
+	"terrain.small-era-mods.ice cave.rockIce.grailRumor" : "The Grail is hidden in an ice cave.",
 	"terrain.small-era-mods.ice cave.rockIce.name" : "Ice Cave",
+	"terrain.small-era-mods.ice cave.subterraIce.grailRumor" : "The Grail is hidden in an ice cave.",
 	"terrain.small-era-mods.ice cave.subterraIce.name" : "Ice Cave",
 	"mod.name" : "Small ERA II mods",
 	"mod.description" : "VCMI ports of various ERA II mods. Click at any submod to get more info in description window",

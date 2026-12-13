@@ -9,7 +9,10 @@
 		"min" : "1.8.0"
 	},
 	"changelog" : {
-		"1.8" : ["VCMI 1.8 compatibility.", "Corrected missing version numbers in eight battle grid variants."],
+		"1.8" : [
+			"VCMI 1.8 compatibility.",
+			"Corrected missing version numbers in eight battle grid variants."
+		],
 		"1.7" : [
 			"Moved new flags submod to the new-style interface mod (still can be installed separately)"
 		],
